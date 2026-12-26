@@ -1,84 +1,42 @@
-<div align="center">
-  <img src="./assets/banner.gif" width="100%" alt="Hacker Workspace Banner" />
+### Jonathan Kris Wicaksono
 
-  <br><br>
+Informatics Engineering student at **Institut Teknologi Bandung (ITB)** and **2× ICPC Asia Jakarta Regionalist**.  
+I work across backend services, database internals, and algorithmic software in Go, Java, Python, C++, and TypeScript.
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=61AFEF&center=true&vCenter=true&width=620&lines=Competitive+Programming+%26+Algorithms;Deepening+in+AI+%26+Machine+Learning;Informatics+%40+Institut+Teknologi+Bandung" alt="Typing SVG" />
+[**jonathankris.dev**](https://jonathankris.dev) · [Resume](https://jonathankris.dev/Jonathan_Kris_Wicaksono_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/jonathan-kris/) · [Email](mailto:jonathankw2005@gmail.com)  
+[Codeforces](https://codeforces.com/profile/jonathankw2005) · [AtCoder](https://atcoder.jp/users/jonathankw2005) · [TLX](https://tlx.toki.id/profiles/jojikw2005) · [LeetCode](https://leetcode.com/u/jonathankw2005/) · [CP Solutions](https://github.com/Joji0/Codeforces)
 
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Neon Divider" />
+---
 
-  <p>
-    CS student at <b>Institut Teknologi Bandung (ITB)</b>.<br>
-    Competitive programmer at heart, currently spending most of my time learning and diving deep into <b>Artificial Intelligence & Machine Learning</b>. Love tackling complex algorithmic puzzles, mathematical modeling, and applying algorithms to intelligent systems.
-  </p>
+### Selected Work
 
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Neon Divider" />
-</div>
+| Project | Summary | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **PostgreSQL Migration Platform** | Encrypted target DB connections, schema browsing, leader approval workflows, and Prometheus/OpenTelemetry telemetry in a 4-person team. | Go, PostgreSQL, React, Docker, Prometheus, OTel | [Repo](https://github.com/ethj0r/IF3110-K02-01) · [Case Study](https://jonathankris.dev/projects/postgresql-migration-platform) |
+| **SQLike Mini DBMS** | Table-level locking, transaction lifecycle tracking, deadlock resolution, and concurrency tests for a pure-Java relational DBMS. | Java, Concurrency Control, Maven | [Repo](https://github.com/SBD-SQLite/mini-dbms-sqlite) · [Case Study](https://jonathankris.dev/projects/sqlike-mini-dbms) |
+| **VoidAutoKey** | Indonesian web text editor with prefix Trie autocomplete, Levenshtein spell check, DP Auto-Space segmentation, and Smart Trim summarization. | Python, FastAPI, Pydantic, Next.js, TypeScript | [Repo](https://github.com/Joji0/VoidAutoKey) · [Case Study](https://jonathankris.dev/projects/voidautokey) |
+| **LaBooBook** | Multimodal book search engine combining Go REST services, Turk-Pentland PCA cover similarity, and SVD/LSA recommendations. | Go, SvelteKit, TypeScript, PCA, SVD | [Repo](https://github.com/Joji0/LaBooBook) · [Case Study](https://jonathankris.dev/projects/laboobook) |
+| **CP-Library** | Personal C++ data structures and algorithms library verified continuously against Yosupo Library Checker via GitHub Actions. | C++, GitHub Actions, Library Checker | [Repo](https://github.com/Joji0/CP-Library) · [Case Study](https://jonathankris.dev/projects/cp-library) |
+| **Nimonscatan** | Hexagonal Catan desktop game engine with a `GameFacade` domain boundary, refactored card/command handling, runtime plugins, and JUnit tests. | Java, JavaFX, JUnit, Maven | [Repo](https://github.com/Joji0/Nimonscatan) · [Case Study](https://jonathankris.dev/projects/nimonscatan) |
 
-<br>
+Also built low-level systems and algorithmic projects including [**PhigrOS**](https://github.com/Joji0/PhigrOS) (32-bit x86 OS kernel in C), [**Arion-Compiler**](https://github.com/Joji0/Arion-Compiler) (optimizing compiler & stack VM in C++), and [**Antizero-Chess**](https://github.com/Joji0/Antizero-Chess) (UCI bitboard chess engine in C++). Full archive at [**jonathankris.dev/projects**](https://jonathankris.dev/projects).
 
-### Competitive Programming
-
-- **ICPC Asia Jakarta Onsite Regional Contest (2025)** — Honorable Mention.
-- **Active Competitor on [Codeforces](https://codeforces.com/profile/jonathankw2005)** — Solved 1,500+ algorithmic problems spanning dynamic programming, graph theory, combinatorics, and advanced data structures.
-
-<br>
-
-### Featured Projects
-
-#### AI & Intelligent Systems
-- **[Antizero-Chess](https://github.com/Joji0/Antizero-Chess)** — High-performance UCI-compliant chess engine in C++17. Implements bitboard board representations, magic bitboard attack generation, evaluation heuristics, and alpha-beta pruning search.
-- **[Automemoir](https://github.com/Joji0/Automemoir-Pattern-Matcher)** — Chromium extension (Manifest V3) for automated pattern matching, text censorship, and computer vision / OCR integration via Tesseract.
-- **[VoidReach](https://github.com/Joji0/VoidReach)** — Real-time Inverse Kinematics (IK) engine for planar robotic arms in C++17 using Damped Least Squares optimization and raylib visualization.
-
-#### Algorithms & Mathematics
-- **[3D-Object-Surface-Voxelizer](https://github.com/Joji0/3D-Object-Surface-Voxelizer)** — Fast 3D mesh voxelizer in C++17 utilizing Octree spatial partitioning, exact SAT collision pruning, and custom SFML software rasterizer.
-- **[Chromatic-Polynomial](https://github.com/Joji0/Chromatic-Polynomial)** — Academic research paper and C++17 benchmark computing graph chromatic polynomials via subset dynamic programming and Lagrange interpolation.
-- **[VoidWrap](https://github.com/Joji0/VoidWrap)** — Interactive 2D Convex Hull visualizer and benchmark suite in vanilla JS & HTML5 Canvas (Graham Scan, Jarvis March, QuickHull).
-- **[Algorithmic-Graph-Theory](https://github.com/Joji0/Algorithmic-Graph-Theory)** — Interactive 2D/3D graph algorithm playground, world-map TSP solver, and edge-colouring timetable scheduler (React, Three.js).
-
-#### Software & Systems
-- **[PhigrOS](https://github.com/Joji0/PhigrOS)** — 32-bit x86 monolithic kernel built from bare metal for OS coursework. Preemptive Round-Robin scheduling (100 Hz PIT timer), 4MB PSE paging, full EXT2 filesystem driver, and interactive VGA shell.
-- **[Arion-Compiler](https://github.com/Joji0/Arion-Compiler)** — End-to-end optimizing compiler and bytecode stack machine VM in C++17 with DFA lexer, LL(1) parser, and TAC P-Code intermediate representation.
-- **[VoidAutoKey](https://github.com/Joji0/VoidAutoKey)** — Full-stack keyboard shortcut manager and keybind optimizer powered by Trie search, Levenshtein matching, and 0/1 Knapsack DP.
-- **[Groddit](https://github.com/Joji0/Groddit)** — Terminal-based Reddit clone in C99 with modular custom ADTs (Graph, Min-Heap, PostTree, Trie, LCG cipher).
-
-<br>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Neon Divider" />
-</div>
-
-<br>
+---
 
 ### Technologies
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,py,c,java,go,ts,js,svelte,react,nextjs,astro,tailwind,threejs,fastapi,postgres,sqlite,linux,bash,git,neovim,latex&theme=dark" alt="Skill Icons" />
-  </a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,py,java,cpp,c,ts,postgres,fastapi,react,nextjs,svelte,docker,prometheus,grafana,githubactions,maven,git,linux&perline=9&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,py,java,cpp,c,ts,postgres,fastapi,react,nextjs,svelte,docker,prometheus,grafana,githubactions,maven,git,linux&perline=9&theme=light" />
+  <img src="https://skillicons.dev/icons?i=go,py,java,cpp,c,ts,postgres,fastapi,react,nextjs,svelte,docker,prometheus,grafana,githubactions,maven,git,linux&perline=9&theme=dark" alt="Go, Python, Java, C++, C, TypeScript, PostgreSQL, FastAPI, React, Next.js, Svelte, Docker, Prometheus, Grafana, GitHub Actions, Maven, Git, Linux" />
+</picture>
 
-<br>
+---
 
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Isometric Contribution Graph" />
-</div>
+### Activity
 
-<br>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Neon Divider" />
-</div>
-
-<br>
-
-### Connect
-
-<div align="center">
-  <a href="https://codeforces.com/profile/jonathankw2005"><img src="https://cdn.simpleicons.org/codeforces" height="48" alt="Codeforces" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/jonathan-kris/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:jonathankw2005@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email" /></a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub Contribution Graph" />
+</picture>
